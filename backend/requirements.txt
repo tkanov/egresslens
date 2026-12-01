@@ -4,15 +4,15 @@
 # package names against a 3.9-3.12 CI matrix.
 #
 # Bump deliberately; Dependabot opens the PRs (see .github/dependabot.yml).
-fastapi>=0.141.1,<1.0
-uvicorn>=0.52.0,<1.0
-sqlalchemy>=2.0.51,<3.0
-pydantic>=2.13.4,<3.0
-python-multipart>=0.0.32,<0.1
-pyyaml>=6.0.3,<7.0
+fastapi>=0.165.0,<1.0
+uvicorn>=0.55.0,<1.0
+sqlalchemy>=2.1.9,<3.0
+pydantic>=2.14.4,<3.0
+python-multipart>=0.0.34,<0.1
+pyyaml>=6.0.4,<7.0
 
 # Required at runtime by fastapi.testclient, which the backend tests use.
-httpx>=0.28.1,<1.0
+httpx>=0.29.0,<1.0
 
 # Not listed above, but required: the `egresslens` CLI package, which owns the
 # policy and enrichment engine that app.policy and app.enrichment re-export.
